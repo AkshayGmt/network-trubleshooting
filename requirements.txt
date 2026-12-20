@@ -1,0 +1,49 @@
+# =========================
+# UI
+# =========================
+streamlit>=1.46.0
+
+# =========================
+# PDF Processing
+# =========================
+pymupdf>=1.26.0
+
+# =========================
+# Text Chunking
+# =========================
+langchain-text-splitters>=0.3.8
+
+# =========================
+# Embeddings & Reranking
+# =========================
+sentence-transformers>=5.0.0
+torch>=2.7.0
+transformers>=4.53.0
+
+# =========================
+# Hugging Face LLM
+# =========================
+huggingface-hub>=0.34.0
+
+# =========================
+# Vector Database
+# =========================
+faiss-cpu>=1.11.0
+
+# =========================
+# Sparse Retrieval
+# =========================
+rank-bm25>=0.2.2
+
+# =========================
+# Numerical Computing
+# =========================
+numpy>=2.3.0
+
+# =========================
+# Environment Variables
+# =========================
+python-dotenv>=1.1.0
+
+#pip install -r requirements.txt     run command
+
